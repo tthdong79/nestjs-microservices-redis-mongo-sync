@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "outDir": "./dist", "declaration": false, "removeComments": true },
+  "include": ["apps/**/*.ts", "modules/**/*.ts"],
+  "exclude": ["dist", "node_modules", "apps/modules/**"]
+}

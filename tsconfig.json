@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es2021",
+    "moduleResolution": "node",
+    "strict": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    "baseUrl": "."
+  },
+  "include": ["apps/**/*.ts", "modules/**/*.ts"],
+  "exclude": ["dist", "node_modules", "apps/modules/**"]   // <— thêm dòng này
+}

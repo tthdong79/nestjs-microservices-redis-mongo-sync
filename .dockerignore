@@ -1,0 +1,18 @@
+# folders nặng/không cần cho build
+node_modules
+apps/**/node_modules
+dist
+apps/**/dist
+
+# VCS/IDE/noise
+.git
+.vscode
+coverage
+test
+**/*.spec.ts
+*.log
+
+# secrets & files không cần
+.env
+Dockerfile
+docker-compose*.yml
